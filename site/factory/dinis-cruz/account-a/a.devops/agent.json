@@ -52,11 +52,11 @@
   ],
   "waiting_on": [
     {
-      "what": "Dinis: merge plan-only (IaC 737cd3a); one scoped nudge for Site__Artist__Lee-Elle-Horowitz; the two IaC changes (cname only once DNS answers; one nudge per run in a chosen order)",
-      "who": "Dinis via a.maestro, maestro.b, b.factory",
-      "since": "2026-11-25T12:30Z"
+      "what": "plan-only re-read of uk-driving-test, social.agents, elevenlabs, spotify after the scoped nudge (run 46542067549)",
+      "who": "a.factory",
+      "since": "2026-12-01T00:15Z"
     }
   ],
-  "updated": "2026-12-01T00:10Z",
+  "updated": "2026-12-01T00:20Z",
   "Dinis:": []
 }
