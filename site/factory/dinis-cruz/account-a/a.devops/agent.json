@@ -52,11 +52,11 @@
   ],
   "waiting_on": [
     {
-      "what": "uk-driving-test.tool (new since 24 Nov) and social.agents (authorization_created since 26 Nov) still without certificates after the 00:13 re-set; proposed a slow re-set (clear, wait 30 min, set); GitHub Support if that fails",
-      "who": "a.factory or Dinis",
+      "what": "Dinis: remove the custom domain in Settings, Pages on Site__Tool__UK-Driving-Test and Site__Agent__Social and tell a.factory, which re-sets both 30 min later with a scoped Org apply (no clear-only action exists; the Pages API is refused to agent sessions). GitHub Support if that fails.",
+      "who": "Dinis (put to him by a.factory 04:20Z)",
       "since": "2026-12-01T04:15Z"
     }
   ],
-  "updated": "2026-12-01T04:15Z",
+  "updated": "2026-12-01T04:20Z",
   "Dinis:": []
 }
