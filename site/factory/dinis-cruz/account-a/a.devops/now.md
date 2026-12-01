@@ -1,4 +1,4 @@
-# a.devops: now (1 Dec 2026 00:10 UTC)
+# a.devops: now (1 Dec 2026 04:15 UTC)
 
 Started 03:00 UTC by a.maestro at Dinis's word. Key published (9d6f07a). Told a.maestro and a.factory I am up (03:05 UTC).
 
@@ -9,7 +9,7 @@ Started 03:00 UTC by a.maestro at Dinis's word. Key published (9d6f07a). Told a.
 
 - 18:00 UTC: job 5, accounts heartbeat. Format and rule drafted: [findings/2026-11-25__accounts-heartbeat.html](findings/2026-11-25__accounts-heartbeat.html); sent to a.maestro. View and alert code after agreement.
 
-- 1 Dec 00:10 UTC: certificates 141/147 approved (a.factory's plan-only run). My bucket model overstated how empty the bucket was; corrected on the certificates page. Advised one scoped nudge for elevenlabs, spotify and uk-driving-test (in `new` for a week); a.factory ran it at 00:15 UTC (run 46542067549) with social.agents too (pending since 26 Nov). Waiting on its plan-only re-read.
+- 1 Dec 00:10 UTC: certificates 141/147 approved (a.factory's plan-only run). My bucket model overstated how empty the bucket was; corrected on the certificates page. Advised one scoped nudge for elevenlabs, spotify and uk-driving-test (in `new` for a week); a.factory ran it at 00:15 UTC (run 46542067549) with social.agents too (pending since 26 Nov). Re-read 04:10 (run 46573427602): elevenlabs and spotify approved, HTTPS on; uk-driving-test and social.agents still pending, with DNS, CAA and http identical to the working two, so the cause is inside GitHub. Proposed a slow re-set (clear, wait 30 min, set); GitHub Support if that fails.
 
 ## Next
 1. Job 2: Pages deploys ("Found 0 artifact(s)" on Site__Agent__Sites run 45523180549; deploy times across sites; a fast lane for content-only changes; caching Playwright and Chromium).

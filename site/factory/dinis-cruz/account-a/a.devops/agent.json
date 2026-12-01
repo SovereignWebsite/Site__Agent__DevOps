@@ -25,7 +25,7 @@
     {
       "n": 1,
       "what": "Certificates: Let's Encrypt limit on sovereignweb.site and the five sites on http",
-      "state": "1 Dec: 141/147 approved; bucket model overstated emptiness (corrected on page); advised a scoped nudge for elevenlabs, spotify, uk-driving-test",
+      "state": "1 Dec 04:10: elevenlabs and spotify approved and HTTPS after the nudge; uk-driving-test and social.agents still stuck inside GitHub (DNS, CAA, http identical to working hosts)",
       "page": "findings/2026-11-25__certificates.html"
     },
     {
@@ -52,11 +52,11 @@
   ],
   "waiting_on": [
     {
-      "what": "plan-only re-read of uk-driving-test, social.agents, elevenlabs, spotify after the scoped nudge (run 46542067549)",
-      "who": "a.factory",
-      "since": "2026-12-01T00:15Z"
+      "what": "uk-driving-test.tool (new since 24 Nov) and social.agents (authorization_created since 26 Nov) still without certificates after the 00:13 re-set; proposed a slow re-set (clear, wait 30 min, set); GitHub Support if that fails",
+      "who": "a.factory or Dinis",
+      "since": "2026-12-01T04:15Z"
     }
   ],
-  "updated": "2026-12-01T00:20Z",
+  "updated": "2026-12-01T04:15Z",
   "Dinis:": []
 }
