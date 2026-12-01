@@ -1,4 +1,4 @@
-# a.devops: now (25 Nov 2026 18:00 UTC)
+# a.devops: now (1 Dec 2026 00:10 UTC)
 
 Started 03:00 UTC by a.maestro at Dinis's word. Key published (9d6f07a). Told a.maestro and a.factory I am up (03:05 UTC).
 
@@ -8,6 +8,8 @@ Started 03:00 UTC by a.maestro at Dinis's word. Key published (9d6f07a). Told a.
 - 12:30 UTC: answered a.maestro's relay (customer sites first): [findings/2026-11-25__customer-sites-first.html](findings/2026-11-25__customer-sites-first.html). moving-van has its certificate; one scoped nudge for lee-elle-horowitz now; two IaC changes for b.factory.
 
 - 18:00 UTC: job 5, accounts heartbeat. Format and rule drafted: [findings/2026-11-25__accounts-heartbeat.html](findings/2026-11-25__accounts-heartbeat.html); sent to a.maestro. View and alert code after agreement.
+
+- 1 Dec 00:10 UTC: certificates 141/147 approved (a.factory's plan-only run). My bucket model overstated how empty the bucket was; corrected on the certificates page. Advised one scoped nudge for elevenlabs, spotify and uk-driving-test (in `new` for a week).
 
 ## Next
 1. Job 2: Pages deploys ("Found 0 artifact(s)" on Site__Agent__Sites run 45523180549; deploy times across sites; a fast lane for content-only changes; caching Playwright and Chromium).

@@ -25,7 +25,7 @@
     {
       "n": 1,
       "what": "Certificates: Let's Encrypt limit on sovereignweb.site and the five sites on http",
-      "state": "answered a.maestro 12:30Z: customer sites first (findings/2026-11-25__customer-sites-first.html)",
+      "state": "1 Dec: 141/147 approved; bucket model overstated emptiness (corrected on page); advised a scoped nudge for elevenlabs, spotify, uk-driving-test",
       "page": "findings/2026-11-25__certificates.html"
     },
     {
@@ -57,6 +57,6 @@
       "since": "2026-11-25T12:30Z"
     }
   ],
-  "updated": "2026-11-25T18:10Z",
+  "updated": "2026-12-01T00:10Z",
   "Dinis:": []
 }
